@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "kicker": "04 / 技術スキル",
+    "heading": "開発を支える",
+    "headingAccent": "ツールと技術。",
+    "intro": "実務経験と継続的な実践学習を通じて身につけた技術スタックです。",
+    "groups": [
+      {
+        "group": "フロントエンド",
+        "items": ["React", "TypeScript", "JavaScript", "HTML", "CSS"]
+      },
+      {
+        "group": "バックエンド・データベース",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "Java",
+          "REST API",
+          "MongoDB",
+          "Mongoose"
+        ]
+      },
+      {
+        "group": "クラウド・開発ツール",
+        "items": ["AWS", "Docker", "Git", "GitHub", "CI/CD"]
+      },
+      {
+        "group": "AI・自動化",
+        "items": ["Gemini API", "OCRワークフロー", "Cypress", "テスト自動化"]
+      }
+    ]
+  }
+}
