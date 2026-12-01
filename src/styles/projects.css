@@ -1,0 +1,68 @@
+.projects-section {
+  padding-top: 110px;
+  padding-bottom: 120px;
+}
+
+.project-list {
+  border-top: 1px solid var(--line);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 65px 1fr 60px;
+  gap: 25px;
+  padding: 34px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.project-number {
+  font-family: Manrope,sans-serif;
+  font-size: 13px;
+  color: #a0aaba;
+  padding-top: 3px;
+}
+
+.project-type {
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #6c83a6;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-main h3 {
+  font-size: 21px;
+}
+
+.project-description {
+  max-width: 790px;
+  font-size: 13px;
+}
+
+.project-details {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 10px 0 17px;
+}
+
+.project-details li {
+  padding-left: 0;
+}
+
+.project-note {
+  font-size: 10px;
+  color: #9aa4b2;
+  margin: 13px 0 0;
+}
+
+.project-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #eff4fc;
+  color: #4b74b5;
+  display: grid;
+  place-items: center;
+}
