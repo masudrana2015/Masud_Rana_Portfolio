@@ -1,0 +1,69 @@
+.contact-section {
+  background: #172b4d;
+  color: white;
+  padding: 95px 0;
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 390px;
+  gap: 70px;
+  align-items: center;
+}
+
+.contact-inner .section-kicker {
+  color: #9eacc1;
+}
+
+.contact-inner h2 span {
+  color: #a9b8ce;
+}
+
+.contact-inner>div>p {
+  color: #bdc8d8;
+  max-width: 430px;
+  margin-top: 20px;
+}
+
+.contact-card {
+  background: #20395f;
+  border: 1px solid #385174;
+  border-radius: 10px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-label {
+  font-size: 9px;
+  letter-spacing: .15em;
+  color: #a9b8ce;
+  font-weight: 700;
+}
+
+.contact-card>a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  color: #f0f4fa;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #385174;
+}
+
+.contact-card>a svg:last-child {
+  margin-left: auto;
+  color: #a9b8ce;
+}
+
+.contact-card>a:hover {
+  color: #9ec1ff;
+}
+
+.contact-hint {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #a9b8ce;
+  margin: 0;
+}
