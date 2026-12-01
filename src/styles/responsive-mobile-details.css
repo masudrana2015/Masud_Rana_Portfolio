@@ -1,0 +1,77 @@
+@media (max-width:620px) {
+  .experience-section,.skills-section {
+    padding: 78px 0;
+  }
+  .section-heading-row {
+    display: block;
+    margin-bottom: 35px;
+  }
+  .section-heading-row>p {
+    margin-top: 20px;
+  }
+  .timeline-item {
+    grid-template-columns: 1fr 15px;
+    gap: 14px;
+    padding: 27px 0;
+  }
+  .timeline-date {
+    grid-column: 1/-1;
+  }
+  .timeline-marker {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .timeline-content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .job-top {
+    display: block;
+  }
+  .job-type {
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .project-card {
+    grid-template-columns: 32px 1fr;
+    gap: 12px;
+    padding: 27px 0;
+  }
+  .project-icon {
+    display: none;
+  }
+  .project-main h3 {
+    font-size: 18px;
+  }
+  .project-details {
+    display: block;
+  }
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .skill-card {
+    padding: 16px;
+    min-height: 145px;
+  }
+  .contact-section {
+    padding: 75px 0;
+  }
+  .contact-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .contact-card {
+    padding: 20px;
+  }
+  .footer {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .footer>span {
+    order: 3;
+    width: 100%;
+  }
+}

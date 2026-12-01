@@ -1,0 +1,35 @@
+@media (max-width:850px) {
+  .nav-links {
+    gap: 17px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 85px;
+  }
+  .hero-visual {
+    height: 380px;
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .trust-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 0;
+  }
+  .trust-inner>.trust-label {
+    width: 100%;
+    text-align: center;
+  }
+  .about-grid {
+    gap: 35px;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .contact-inner {
+    grid-template-columns: 1fr 340px;
+    gap: 35px;
+  }
+}
