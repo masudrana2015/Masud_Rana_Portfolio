@@ -1,10 +1,14 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Dependencies
 node_modules/
-dist/
-.vercel/
-coverage/
-.DS_Store
-*.local
+
+# Environment variables
 .env
 .env.*
 !.env.example
-.vscode/
+
+# Build output
+dist/
