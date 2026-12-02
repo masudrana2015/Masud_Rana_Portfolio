@@ -1,0 +1,89 @@
+.experience-section,.skills-section {
+  background: #f8fafc;
+  padding: 100px 0 110px;
+}
+
+.section-heading-row {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.section-heading-row>p {
+  max-width: 330px;
+  margin-bottom: 5px;
+}
+
+.timeline {
+  border-top: 1px solid #e4e9ef;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 180px 22px 1fr;
+  gap: 24px;
+  padding: 34px 0;
+  border-bottom: 1px solid #e4e9ef;
+}
+
+.timeline-date {
+  font-size: 10px;
+  letter-spacing: .1em;
+  color: #8b96a7;
+  font-weight: 700;
+  padding-top: 5px;
+}
+
+.timeline-marker {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border: 2px solid #4c78bd;
+  border-radius: 50%;
+  margin-top: 6px;
+  box-shadow: 0 0 0 5px #e9eff9;
+}
+
+.job-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 20px;
+}
+
+.job-top h3,.project-main h3 {
+  font-family: Manrope,sans-serif;
+  font-size: 19px;
+  letter-spacing: -.03em;
+  margin: 0 0 6px;
+}
+
+.company {
+  font-size: 12px;
+  color: #60718b;
+  margin: 0 0 17px;
+}
+
+.job-type {
+  font-size: 10px;
+  color: #65758b;
+  border: 1px solid #e0e6ee;
+  padding: 6px 9px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.timeline-content>p {
+  font-size: 13px;
+  max-width: 720px;
+}
+
+.timeline-content ul,.project-details {
+  padding-left: 18px;
+  color: #687588;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 13px 0 17px;
+}

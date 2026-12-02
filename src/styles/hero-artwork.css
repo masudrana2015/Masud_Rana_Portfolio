@@ -1,0 +1,65 @@
+.visual-orbit {
+  position: absolute;
+  border: 1px solid #dce6f4;
+  border-radius: 50%;
+  transform: rotate(-24deg);
+}
+
+.orbit-one {
+  width: 390px;
+  height: 220px;
+}
+
+.orbit-two {
+  width: 330px;
+  height: 310px;
+  transform: rotate(42deg);
+}
+
+.floating-chip {
+  position: absolute;
+  z-index: 2;
+  background: #fff;
+  border: 1px solid #e4eaf2;
+  box-shadow: 0 8px 24px #263c5a12;
+  padding: 10px 13px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.chip-react {
+  right: 3px;
+  top: 90px;
+}
+
+.chip-symbol {
+  color: #4d82d7;
+  font-size: 16px;
+  vertical-align: -2px;
+  margin-right: 5px;
+}
+
+.chip-ts {
+  bottom: 65px;
+  left: 10px;
+  color: #3170bd;
+}
+
+.sparkle {
+  position: absolute;
+  color: #7b9ddd;
+}
+
+.sparkle-a {
+  font-size: 23px;
+  right: 38px;
+  bottom: 93px;
+}
+
+.sparkle-b {
+  font-size: 16px;
+  left: 48px;
+  top: 95px;
+}

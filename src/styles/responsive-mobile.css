@@ -1,0 +1,76 @@
+@media (max-width:620px) {
+  .section-wrap,.topbar {
+    width: calc(100% - 36px);
+  }
+  .topbar {
+    height: 68px;
+  }
+  .nav-links {
+    display: none;
+  }
+  .nav-contact {
+    padding: 9px 11px;
+  }
+  .hero {
+    padding-top: 70px;
+    padding-bottom: 55px;
+    gap: 12px;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .hero-intro {
+    font-size: 14px;
+  }
+  .hero-meta {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+  }
+  .hero-visual {
+    height: 330px;
+    transform: scale(.92);
+    transform-origin: top center;
+    margin-bottom: -20px;
+  }
+  .card-front {
+    left: 0;
+    width: 300px;
+  }
+  .card-back {
+    right: 0;
+    width: 240px;
+  }
+  .orbit-one {
+    width: 310px;
+  }
+  .orbit-two {
+    width: 270px;
+  }
+  .chip-react {
+    right: -3px;
+  }
+  .trust-inner {
+    gap: 13px;
+  }
+  .trust-inner b {
+    font-size: 10px;
+  }
+  .trust-inner i {
+    display: none;
+  }
+  .about-section,.projects-section {
+    padding-top: 78px;
+    padding-bottom: 82px;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .about-grid h2,.section-heading-row h2,.contact-inner h2 {
+    font-size: 38px;
+  }
+  .about-facts {
+    gap: 22px;
+  }
+}

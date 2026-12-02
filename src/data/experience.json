@@ -1,0 +1,46 @@
+{
+  "experience": {
+    "kicker": "02 / 職務経歴",
+    "heading": "これまでの経験で",
+    "headingAccent": "価値を生み出す。",
+    "intro": "アプリケーション開発、自動化、クラウドを活用した業務フローの経験があります。",
+    "items": [
+      {
+        "date": "2026年4月 — 現在",
+        "title": "ウェブエンジニア",
+        "company": "株式会社YOU優CARE · 日本・東京",
+        "type": "正社員",
+        "duration": "",
+        "description": "ウェブアプリケーションの開発・改善に従事。フロントエンドおよびバックエンド機能の実装、既存システムの保守、技術的な問題の調査を担当。",
+        "highlights": [
+          "ReactおよびJavaScript／TypeScriptを使用した画面の開発・保守",
+          "Node.js、Express.js、MongoDBを使用したバックエンドAPIの開発・更新",
+          "Gemini APIとOCRを活用したAI業務自動化の開発",
+          "テスト、デバッグ、デプロイ関連の改善を支援"
+        ],
+        "tags": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Gemini API"
+        ]
+      },
+      {
+        "date": "前職",
+        "title": "QA自動化エンジニア",
+        "company": "Tekarsh",
+        "type": "",
+        "duration": "1年3か月",
+        "description": "ブラウザテストの自動化に取り組み、CIおよびAWS関連のエンジニアリング業務フローを支援。",
+        "highlights": [
+          "Page Object Modelの考え方に基づき、Cypress自動テストを作成・保守",
+          "テストおよびビルドの業務フローでAWS CodeBuild、S3、CloudWatch、Secrets Managerを使用",
+          "自動テストの失敗原因を調査し、継続的な品質改善を支援"
+        ],
+        "tags": ["Cypress", "JavaScript", "AWS", "CI/CD"]
+      }
+    ]
+  }
+}

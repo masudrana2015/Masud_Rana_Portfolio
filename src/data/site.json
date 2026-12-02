@@ -1,0 +1,83 @@
+{
+  "site": {
+    "name": "Masud Rana",
+    "initials": "MR",
+    "role": "ウェブエンジニア",
+    "location": "日本・東京",
+    "email": "YOUR_EMAIL@example.com",
+    "github": "https://github.com/masudrana2015",
+    "linkedin": "https://www.linkedin.com/",
+    "linkedinLabel": "LinkedInのURLを設定してください",
+    "contactCta": "お問い合わせ",
+    "backToTop": "ページの先頭へ ↑",
+    "githubLabel": "github.com/masudrana2015"
+  },
+  "navigation": [
+    {
+      "label": "自己紹介",
+      "href": "#about"
+    },
+    {
+      "label": "職務経歴",
+      "href": "#experience"
+    },
+    {
+      "label": "プロジェクト",
+      "href": "#projects"
+    },
+    {
+      "label": "スキル",
+      "href": "#skills"
+    }
+  ],
+  "hero": {
+    "eyebrow": "ウェブエンジニア · 日本・東京",
+    "title": "役立つ",
+    "titleAccent": "ウェブ体験をつくる。",
+    "intro": "Masud Ranaです。フロントエンドおよびフルスタック開発を中心に取り組むウェブエンジニアです。実際のビジネス課題を、信頼性の高いアプリケーションや実用的な自動化ツールに変えることを大切にしています。",
+    "primaryAction": "制作実績を見る",
+    "secondaryAction": "詳しいプロフィール",
+    "technologyLine": "React · TypeScript · Node.js",
+    "visual": {
+      "status": "開発中",
+      "heading": "開発・改善",
+      "ideaPrefix": "const idea =",
+      "ideaValue": "\"実際の課題\"",
+      "solutionPrefix": "const solution =",
+      "solutionValue": "build(idea)",
+      "comment": "// 改善・テスト・品質向上",
+      "result": "リリース準備完了",
+      "reactLabel": "React",
+      "typescriptLabel": "TypeScript",
+      "typescriptPrefix": "TS",
+      "ariaLabel": "ソフトウェア開発を表す抽象的なイラスト"
+    }
+  },
+  "footer": "ReactとTypeScriptで設計・開発しました。",
+  "about": {
+    "kicker": "01 / 自己紹介",
+    "heading": "実践的なエンジニアリング、",
+    "headingAccent": "継続的な学習。",
+    "paragraphs": [
+      "ウェブアプリケーションの開発・保守およびテスト自動化の実務経験を持つソフトウェアエンジニアです。現在はReactによる画面開発、Express APIの開発、MongoDBとの連携、AIを活用した業務フローの構築に取り組んでいます。",
+      "以前のテスト自動化業務で培った品質重視の考え方を大切にしています。明確なコミュニケーション、丁寧な実装、経験豊富なチームメンバーから学ぶ姿勢を重視しています。"
+    ],
+    "facts": [
+      {
+        "title": "ウェブ開発",
+        "detail": "React · TypeScript · Node.js"
+      },
+      {
+        "title": "エンジニアとしての姿勢",
+        "detail": "開発 · テスト · 改善"
+      }
+    ]
+  },
+  "trustLabel": "使用技術・経験",
+  "trustItems": [
+    "フロントエンド開発",
+    "バックエンドAPI",
+    "AIを活用した業務自動化",
+    "品質エンジニアリング"
+  ]
+}

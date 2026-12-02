@@ -1,0 +1,44 @@
+.about-section {
+  padding-top: 112px;
+  padding-bottom: 118px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.about-grid h2,.section-heading-row h2,.contact-inner h2 {
+  font-size: clamp(37px,4vw,49px);
+}
+
+.about-copy p,.section-heading-row>p,.timeline-content>p,.project-description,.contact-inner>div>p {
+  color: #687588;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 15px;
+}
+
+.about-facts {
+  display: flex;
+  gap: 38px;
+  margin-top: 29px;
+  padding-top: 23px;
+  border-top: 1px solid var(--line);
+}
+
+.about-facts div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-facts strong {
+  font-size: 12px;
+}
+
+.about-facts span {
+  font-size: 11px;
+  color: #8490a1;
+}

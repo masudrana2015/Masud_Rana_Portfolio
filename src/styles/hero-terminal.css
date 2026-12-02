@@ -1,0 +1,118 @@
+.visual-card {
+  position: absolute;
+  border: 1px solid #e1e7ef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 22px 60px #31476718;
+}
+
+.card-back {
+  width: 270px;
+  height: 190px;
+  top: 72px;
+  right: 15px;
+  padding: 20px;
+  transform: rotate(7deg);
+  opacity: .9;
+}
+
+.fake-dots {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 25px;
+}
+
+.fake-dots i {
+  width: 6px;
+  height: 6px;
+  background: #d7deea;
+  border-radius: 50%;
+}
+
+.code-line {
+  height: 7px;
+  border-radius: 10px;
+  background: #dce7f8;
+  margin: 13px 0;
+}
+
+.code-line.short {
+  width: 32%;
+}
+
+.code-line.medium {
+  width: 62%;
+}
+
+.code-line.long {
+  width: 85%;
+}
+
+.code-line.muted {
+  background: #edf1f6;
+  width: 73%;
+}
+
+.card-front {
+  width: 330px;
+  min-height: 215px;
+  top: 142px;
+  left: 12px;
+  padding: 19px 20px;
+  transform: rotate(-3deg);
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #5e6b7e;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.terminal-icon {
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: #eef3ff;
+  color: #3867b8;
+}
+
+.terminal-code {
+  padding: 18px 12px;
+  font-family: monospace;
+  font-size: 11px;
+  color: #536174;
+}
+
+.terminal-code p {
+  margin: 8px 0;
+}
+
+.terminal-code b {
+  color: #3867b8;
+  font-weight: 600;
+}
+
+.terminal-code em {
+  font-style: normal;
+  color: #13916c;
+}
+
+.terminal-comment {
+  color: #a0aaba;
+}
+
+.terminal-result {
+  padding-top: 8px;
+  border-top: 1px solid #edf0f4;
+  color: #39485e;
+}
+
+.terminal-result span {
+  color: #17a477;
+  margin-right: 7px;
+}

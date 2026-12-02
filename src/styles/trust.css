@@ -1,0 +1,35 @@
+.trust-strip {
+  background: #f8fafc;
+  border-top: 1px solid #f0f2f6;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.trust-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #536174;
+}
+
+.trust-inner>span {
+  font-size: 9px;
+  letter-spacing: .15em;
+  color: #98a2b3;
+  font-weight: 700;
+}
+
+.trust-inner b {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trust-inner i {
+  height: 4px;
+  width: 4px;
+  border-radius: 50%;
+  background: #c7d0dc;
+}
+
+.trust-item { display: flex; align-items: center; gap: 16px; }
