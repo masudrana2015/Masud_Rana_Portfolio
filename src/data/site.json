@@ -7,7 +7,7 @@
     "email": "mdmasud1031@gmail.com",
     "github": "https://github.com/masudrana2015",
     "linkedin": "https://www.linkedin.com/in/masud-rana-30811a218/",
-    "linkedinLabel": "LinkedInのURLを設定してください",
+    "linkedinLabel": "LinkedIn",
     "contactCta": "お問い合わせ",
     "backToTop": "ページの先頭へ ↑",
     "githubLabel": "github.com/masudrana2015"
@@ -32,12 +32,12 @@
   ],
   "hero": {
     "eyebrow": "ウェブエンジニア · 日本・東京",
-    "title": "役立つ",
-    "titleAccent": "ウェブ体験をつくる。",
-    "intro": "Masud Ranaです。フロントエンドおよびフルスタック開発を中心に取り組むウェブエンジニアです。実際のビジネス課題を、信頼性の高いアプリケーションや実用的な自動化ツールに変えることを大切にしています。",
+    "title": "",
+    "titleAccent": "アイデアを、使われるプロダクトへ。",
+    "intro": "Masud Ranaです。React・TypeScriptを用いたフロントエンド開発から、Node.js・Expressによるバックエンド開発まで、Webアプリケーションの開発に取り組んでいます。既存システムの機能改善や保守に加え、Gemini APIを活用したAI業務自動化ツールの開発にも携わっています。技術を実際の課題解決につなげ、使いやすさ・保守性・実用性を備えたプロダクトを生み出すことを目指しています。",
     "primaryAction": "制作実績を見る",
     "secondaryAction": "詳しいプロフィール",
-    "technologyLine": "React · TypeScript · Node.js",
+    "technologyLine": "React · TypeScript · Node.js · Express · MongoDB · Gemini API",
     "visual": {
       "status": "開発中",
       "heading": "開発・改善",
@@ -53,31 +53,35 @@
       "ariaLabel": "ソフトウェア開発を表す抽象的なイラスト"
     }
   },
-  "footer": "ReactとTypeScriptで設計・開発しました。",
+  "footer": "ReactとTypeScriptを中心に、実務で培った経験を活かして開発しています。",
   "about": {
     "kicker": "01 / 自己紹介",
-    "heading": "実践的なエンジニアリング、",
-    "headingAccent": "継続的な学習。",
+    "heading": "実践的な開発経験と、",
+    "headingAccent": "技術への探究心。",
     "paragraphs": [
-      "ウェブアプリケーションの開発・保守およびテスト自動化の実務経験を持つソフトウェアエンジニアです。現在はReactによる画面開発、Express APIの開発、MongoDBとの連携、AIを活用した業務フローの構築に取り組んでいます。",
-      "以前のテスト自動化業務で培った品質重視の考え方を大切にしています。明確なコミュニケーション、丁寧な実装、経験豊富なチームメンバーから学ぶ姿勢を重視しています。"
+      "日本の企業でウェブエンジニアとして勤務し、Webアプリケーションの開発・保守・機能改善に携わっています。React・JavaScript・TypeScriptを用いたフロントエンド開発、Node.js・ExpressによるバックエンドAPIの開発、MongoDBとのデータ連携など、幅広い領域で実務経験を積んでいます。",
+      "また、Gemini APIとOCR技術を活用したPDFからExcelへの自動変換システムなど、AIを活用した業務効率化にも取り組んでいます。以前のQA自動化エンジニアとしての経験で培った品質への意識を活かし、テストしやすく、保守しやすいコードを書くことを大切にしています。新しい技術を積極的に学び、チームと協力しながら実用的なソリューションを開発できるエンジニアを目指しています。"
     ],
     "facts": [
       {
-        "title": "ウェブ開発",
-        "detail": "React · TypeScript · Node.js"
+        "title": "フロントエンド・バックエンド",
+        "detail": "React · TypeScript · Node.js · Express"
       },
       {
-        "title": "エンジニアとしての姿勢",
-        "detail": "開発 · テスト · 改善"
+        "title": "AI・業務自動化",
+        "detail": "Gemini API · OCR · PDF / Excel"
+      },
+      {
+        "title": "品質エンジニアリング",
+        "detail": "Cypress · AWS · テスト自動化"
       }
     ]
   },
-  "trustLabel": "使用技術・経験",
+  "trustLabel": "使用技術・実務経験",
   "trustItems": [
-    "フロントエンド開発",
-    "バックエンドAPI",
-    "AIを活用した業務自動化",
-    "品質エンジニアリング"
+    "React・TypeScriptによる画面開発",
+    "Node.js・ExpressによるAPI開発",
+    "Gemini APIを活用した業務自動化",
+    "QA・テスト自動化・品質改善"
   ]
 }
